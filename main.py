@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "2027: Bitcoin guards the savings, AI does the chores, "
-    "and humans get promoted to the only job left: deciding what matters."
+    "By 2027 Bitcoin will be the vault, AI the staff, "
+    "and the scarcest asset will be a human who still knows what to want."
 )
 
 
